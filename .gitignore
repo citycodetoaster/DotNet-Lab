@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+/.idea/
+
+*.zip
+
+/Game_Midterm/
+/Game-2025-1112/
+/新增資料夾/
+/114-1-ExerciseLinks.html
+/114-1-ExerciseLinks.zip
+/114-1-Game-Introduction.html
+/Game-Course-Introduction.zip
+/Game_Midterm.zip
+
+
